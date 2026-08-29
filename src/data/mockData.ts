@@ -1,8 +1,8 @@
 export const siteTitle = "Integral Labs";
 
 export const navLinks = [
-  { label: "The Problem", href: "#problem" },
-  { label: "The Solution", href: "#solution" },
+  { label: "The Problem", href: "/#problem" },
+  { label: "The Solution", href: "/#solution" },
 ];
 
 export const hero = {

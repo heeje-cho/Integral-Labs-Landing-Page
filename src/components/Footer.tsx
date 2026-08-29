@@ -17,6 +17,23 @@ export const Footer: React.FC<FooterProps> = ({ className = "" }) => {
             {footer.copyright}
           </p>
         </div>
+        <nav
+          aria-label="Legal"
+          className="flex gap-6 md:justify-self-end"
+        >
+          <a
+            className="font-body text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-950"
+            href="/terms"
+          >
+            Terms of Service
+          </a>
+          <a
+            className="font-body text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-950"
+            href="/privacy"
+          >
+            Privacy Policy
+          </a>
+        </nav>
       </div>
     </footer>
   );
